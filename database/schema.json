@@ -1,0 +1,41 @@
+{
+  "tables": {
+    "flights": {
+      "columns": [
+        "flight_id",
+        "label",
+        "created_at"
+      ],
+      "primary_key": "flight_id"
+    },
+    "flight_parameters": {
+      "columns": [
+        "id",
+        "flight_id",
+        "p0_mean",
+        "p0_std",
+        "..."
+      ],
+      "foreign_key": "flight_id -> flights.flight_id"
+    },
+    "anomalies": {
+      "columns": [
+        "id",
+        "flight_id",
+        "anomaly_score",
+        "anomaly_type",
+        "risk_level"
+      ],
+      "foreign_key": "flight_id -> flights.flight_id"
+    },
+    "mission_reports": {
+      "columns": [
+        "id",
+        "flight_id",
+        "report_date",
+        "summary",
+        "recommendations"
+      ]
+    }
+  }
+}

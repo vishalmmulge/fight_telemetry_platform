@@ -1,0 +1,57 @@
+{
+  "dataset_info": {
+    "name": "NASA DASHlink Flight Data",
+    "source": "DASHlink_full_fourclass_raw_comp.npz",
+    "loaded_at": "2026-06-26T01:36:51.404482",
+    "file_size_mb": 1677.8178663253784
+  },
+  "arrays": {
+    "data": {
+      "shape": [
+        99837,
+        160,
+        20
+      ],
+      "dtype": "float64",
+      "size": 319478400,
+      "dimensions": 3,
+      "min": -290.3081,
+      "max": 14039.223999999998,
+      "mean": 322.26015004046315,
+      "std": 859.0003807127157
+    },
+    "label": {
+      "shape": [
+        99837
+      ],
+      "dtype": "float64",
+      "size": 99837,
+      "dimensions": 1,
+      "min": 0.0,
+      "max": 3.0,
+      "mean": 0.14312329096427176,
+      "std": 0.4734812918628551
+    }
+  },
+  "features": {
+    "telemetry_data": "data",
+    "n_flights": 99837,
+    "n_timesteps": 160,
+    "n_features": 20,
+    "target": "label",
+    "classes": [
+      0.0,
+      1.0,
+      2.0,
+      3.0
+    ],
+    "n_classes": 4
+  },
+  "statistics": {
+    "total_arrays": 2,
+    "total_flights": 99837,
+    "total_timesteps": 160,
+    "total_features": 20,
+    "total_data_points": 319478400
+  }
+}
