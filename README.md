@@ -18,11 +18,11 @@ Takes raw NPZ telemetry data (99,837 flights, 20 sensor parameters, 160 timestep
 
 ## Results
 
-| Model | Accuracy | F1-Score |
-|---|---|---|
-| Isolation Forest | 86.81% | 0.3383 |
-| Random Forest | 95.11% | 0.7091 |
-| Gradient Boosting | **96.13%** | **0.7919** |
+| Model            |  Accuracy  | F1-Score   |
+|------------------|------------|------------|
+| Isolation Forest | 86.81%     | 0.3383     |
+| Random Forest    | 95.11%     | 0.7091     |
+| Gradient Boosting| **96.13%** | **0.7919** |
 
 Dataset breakdown: 89.81% nominal flights, 10.19% anomalous (3 anomaly types)
 
@@ -93,15 +93,15 @@ start_unified_platform.bat
 
 ## API endpoints
 
-| Method | Route | Description |
-|---|---|---|
-| GET | `/flights` | list flights, supports pagination + label filter |
-| GET | `/flights/{id}` | single flight |
-| GET | `/statistics` | dataset stats |
-| GET | `/anomalies` | anomalous flights only |
-| POST | `/predict` | run anomaly prediction |
-| GET | `/report` | download HTML report |
-| GET | `/health` | health check |
+|Method|      Route      |                Description                       |
+|------|-----------------|--------------------------------------------------|
+| GET  | `/flights`      | list flights, supports pagination + label filter |
+| GET  | `/flights/{id}` | single flight                                    |
+| GET  | `/statistics`   | dataset stats                                    |
+| GET  | `/anomalies`    | anomalous flights only                           |
+| POST | `/predict`      | run anomaly prediction                           |
+| GET  | `/report`       | download HTML report                             |
+| GET  | `/health`       | health check                                     |
 
 Swagger docs at `http://localhost:8000/docs`
 
@@ -165,6 +165,15 @@ Services: API on 8000, dashboard on 8050.
 ---
 
 ## Dataset
+
+
+
+
+
+
+
+
+
 
 NASA DASHlink — public aviation safety dataset. Flight data recorded during final approach phase (160-second windows, 20 parameters).
 
